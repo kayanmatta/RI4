@@ -1,0 +1,8 @@
+{
+  "name": "modr4",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "projeto-base": "file:../inicio"
+  }
+}

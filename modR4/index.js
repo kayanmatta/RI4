@@ -1,0 +1,51 @@
+import { Cliente, Empresa, Telefone, Endereco } from "projeto-base"
+
+let telEmp1 = new Telefone(12, 2151587766)
+let telEmp2 = new Telefone(35, 9515266)
+let endEmp = new Endereco("SP", "São josé dos Campos", "Rua Iguape", 123)
+let empresa1 = new Empresa("123 LTDA", "Web Estoque", 80805238000123, endEmp)
+empresa1.telefones.add(telEmp1)
+empresa1.telefones.add(telEmp2)
+
+let endCl1 = new Endereco("SP", "Taubaté", "Rua Pavão", 88)
+let cliente1 = new Cliente("Alissa", 77757289068, endCl1)
+let telCl1 = new Telefone(12, 91571515131)
+let telCl2 = new Telefone(11, 9695215822)
+cliente1.telefones.add(telCl1)
+cliente1.telefones.add(telCl2)
+
+let endCl2 = new Endereco("SP", "São josé dos Campos", "Rua Antares", 56)
+let cliente2 = new Cliente("Breno", 82018131036, endCl2)
+let telCl3 = new Telefone(12, 966908469)
+let telCl4 = new Telefone(12, 983041241580)
+cliente2.telefones.add(telCl3)
+cliente2.telefones.add(telCl4)
+
+let endCl3 = new Endereco("SP", "Jacareí", "Rua Gardênias", 74)
+let cliente3 = new Cliente("Cláudia", 88209051083, endCl3)
+let telCl5 = new Telefone(12, 96623469)
+let telCl6 = new Telefone(12, 9834124140)
+cliente3.telefones.add(telCl5)
+cliente3.telefones.add(telCl6)
+
+let endCl4 = new Endereco("SP", "São josé dos Campos", "Rua Vladmir Herzog", 36)
+let cliente4 = new Cliente("Daniel", 30037368095, endCl4)
+let telCl7 = new Telefone(12, 966908469)
+let telCl8 = new Telefone(12, 983049580)
+cliente4.telefones.add(telCl7)
+cliente4.telefones.add(telCl8)
+
+let endCl5 = new Endereco("SP", "Mogi das Cruzes", "Rua Almas", 112)
+let cliente5 = new Cliente("Eduarda", 80262712032, endCl5)
+let telCl9 = new Telefone(12, 92151269)
+let telCl10 = new Telefone(12, 9815159580)
+cliente5.telefones.add(telCl9)
+cliente5.telefones.add(telCl10)
+
+empresa1.clientes.add(cliente1)
+empresa1.clientes.add(cliente2)
+empresa1.clientes.add(cliente3)
+empresa1.clientes.add(cliente4)
+empresa1.clientes.add(cliente5)
+
+console.log(empresa1.detalhe())
